@@ -1,0 +1,68 @@
+[
+  {
+    "id": "TRUCK-01",
+    "type": "給水車",
+    "lat": 35.6700,
+    "lon": 139.7600,
+    "capacity": 3000,
+    "capacity_unit": "L",
+    "status": "available",
+    "crew": 2,
+    "capability": ["water_supply"]
+  },
+  {
+    "id": "TRUCK-02",
+    "type": "物資輸送車",
+    "lat": 35.6850,
+    "lon": 139.7450,
+    "capacity": 2000,
+    "capacity_unit": "kg",
+    "status": "available",
+    "crew": 2,
+    "capability": ["supply_delivery"]
+  },
+  {
+    "id": "TEAM-01",
+    "type": "現地確認チーム",
+    "lat": 35.7000,
+    "lon": 139.7300,
+    "capacity": 4,
+    "capacity_unit": "人",
+    "status": "available",
+    "crew": 4,
+    "capability": ["scouting", "first_aid"]
+  },
+  {
+    "id": "TEAM-02",
+    "type": "救助チーム",
+    "lat": 35.6730,
+    "lon": 139.7250,
+    "capacity": 6,
+    "capacity_unit": "人",
+    "status": "available",
+    "crew": 6,
+    "capability": ["rescue", "first_aid"]
+  },
+  {
+    "id": "GEN-01",
+    "type": "発電機",
+    "lat": 35.6600,
+    "lon": 139.7200,
+    "capacity": 50,
+    "capacity_unit": "kVA",
+    "status": "available",
+    "crew": 1,
+    "capability": ["power_supply"]
+  },
+  {
+    "id": "ENG-01",
+    "type": "重機(道路啓開)",
+    "lat": 35.7050,
+    "lon": 139.7700,
+    "capacity": 1,
+    "capacity_unit": "台",
+    "status": "available",
+    "crew": 2,
+    "capability": ["road_clearing"]
+  }
+]

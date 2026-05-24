@@ -1,0 +1,74 @@
+[
+  {
+    "id": "INC-001",
+    "type": "浸水",
+    "lat": 35.6810,
+    "lon": 139.7670,
+    "severity": 5,
+    "confidence": 0.86,
+    "reported_at": "2026-05-24T08:12:00",
+    "source": "市民通報×12件",
+    "note": "千代田区周辺で道路冠水の通報が集中。地下駐車場2箇所で浸水確認",
+    "affected_people": 230
+  },
+  {
+    "id": "INC-002",
+    "type": "停電",
+    "lat": 35.6900,
+    "lon": 139.7000,
+    "severity": 4,
+    "confidence": 0.78,
+    "reported_at": "2026-05-24T08:25:00",
+    "source": "電力会社API",
+    "note": "新宿区の一部で停電。避難所(西新宿小)が停電中、自家発電未稼働",
+    "affected_people": 480
+  },
+  {
+    "id": "INC-003",
+    "type": "物資不足",
+    "lat": 35.6580,
+    "lon": 139.7450,
+    "severity": 3,
+    "confidence": 0.72,
+    "reported_at": "2026-05-24T07:40:00",
+    "source": "避難所在庫システム",
+    "note": "港区芝公園避難所で飲料水在庫が閾値以下(残2時間分)",
+    "affected_people": 150
+  },
+  {
+    "id": "INC-004",
+    "type": "道路寸断",
+    "lat": 35.7100,
+    "lon": 139.7800,
+    "severity": 4,
+    "confidence": 0.91,
+    "reported_at": "2026-05-24T08:30:00",
+    "source": "交通管制カメラAI検知",
+    "note": "倒木により幹線道路1車線塞がる。救急車1台が迂回中",
+    "affected_people": 0
+  },
+  {
+    "id": "INC-005",
+    "type": "避難所混雑",
+    "lat": 35.6650,
+    "lon": 139.7700,
+    "severity": 3,
+    "confidence": 0.80,
+    "reported_at": "2026-05-24T08:05:00",
+    "source": "避難所入退場カウンター",
+    "note": "中央区立月島第一小避難所が定員95%。次の受入先案内が必要",
+    "affected_people": 380
+  },
+  {
+    "id": "INC-006",
+    "type": "要救助",
+    "lat": 35.6750,
+    "lon": 139.7200,
+    "severity": 5,
+    "confidence": 0.65,
+    "reported_at": "2026-05-24T08:35:00",
+    "source": "SNS解析",
+    "note": "渋谷区内で建物1階閉じ込めの可能性。未確認情報、現地確認必須",
+    "affected_people": 3
+  }
+]

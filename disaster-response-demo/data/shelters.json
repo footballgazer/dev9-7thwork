@@ -1,0 +1,6 @@
+[
+  {"id": "SHL-01", "name": "西新宿小学校", "lat": 35.6905, "lon": 139.6995, "capacity": 500, "current": 380, "power": false, "water": true},
+  {"id": "SHL-02", "name": "芝公園避難所", "lat": 35.6585, "lon": 139.7455, "capacity": 300, "current": 150, "power": true, "water": false},
+  {"id": "SHL-03", "name": "月島第一小", "lat": 35.6655, "lon": 139.7705, "capacity": 400, "current": 380, "power": true, "water": true},
+  {"id": "SHL-04", "name": "千代田公民館", "lat": 35.6815, "lon": 139.7680, "capacity": 250, "current": 90, "power": true, "water": true}
+]
